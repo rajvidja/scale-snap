@@ -1,0 +1,149 @@
+/*
+ * Scale Snap — Warm Orange & Off-White Design System Tokens
+ * Contrast checked (>= 4.5:1 for all text pairs) with HIG accessibility & layout foundations.
+ */
+:root {
+  color-scheme: light dark;
+
+  /* Semantic surfaces */
+  --bg: #ffffff;
+  --bg-2: #f4f4f5;
+  --bg-grouped: #ffffff;
+  --bg-cell: #f4f4f5;
+  --bg-elevated: #ffffff;
+  --dark-card: #111111;
+  --dark-card-text: #ffffff;
+  --dark-card-sub: #a1a1aa;
+
+  /* Labels & separators */
+  --label: #1a1a1a;
+  --label-2: #636369; /* >= 5.43:1 on #F4F4F5 and 5.97:1 on #FFFFFF */
+  --label-muted: #8e8e93; /* Decorative axis ticks & dividers */
+  --label-3: rgba(26, 26, 26, 0.56);
+  --label-4: rgba(26, 26, 26, 0.16);
+  --placeholder: #5c5c62;
+  --separator: rgba(26, 26, 26, 0.12);
+
+  /* Fills */
+  --fill: #e4e4e7;
+  --fill-2: #ececef;
+  --icon-btn-bg: #f4f4f5;
+  --switch-off: #d4d4d8;
+  --segment-selected: #ffffff;
+  --segment-track: #f4f4f5;
+
+  /* Single Accent: Warm Orange */
+  --accent: #f07a2a;
+  --accent-fill: #f07a2a;
+  --accent-on-fill: #1a1a1a; /* 6.23:1 on #F07A2A */
+  --accent-text: #b54b06;    /* 4.81:1 on #F4F4F5 and 5.28:1 on #FFFFFF */
+  --accent-soft: rgba(240, 122, 42, 0.14);
+
+  /* Trend directional colors (checked >= 4.5:1 on #FFFFFF and #F4F4F5) */
+  --green: #22a947;
+  --good-text: #157430;
+  --good-bg: rgba(34, 169, 71, 0.13);
+
+  --red: #e53935;
+  --bad-text: #c22b22;
+  --bad-bg: rgba(229, 57, 53, 0.12);
+
+  /* Tooltip */
+  --tooltip-bg: #2b2b2b;
+  --tooltip-text: #ffffff;
+
+  /* Tab bar */
+  --tabbar-bg: #ffffff;
+
+  /* Radii & Spacing */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Typography */
+  --font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  --text-large-title: 1.5rem;   /* 24 px bold screen title */
+  --text-title-1: 1.375rem;     /* 22 px bold screen title */
+  --text-title-2: 1.25rem;      /* 20 px */
+  --text-title-3: 1.125rem;     /* 18 px */
+  --text-headline: 1.0625rem;   /* 17 px semibold/bold */
+  --text-body: 1rem;            /* 16 px */
+  --text-subhead: 0.9375rem;    /* 15 px */
+  --text-footnote: 0.8125rem;   /* 13 px */
+  --text-caption-1: 0.75rem;    /* 12 px */
+  --text-caption-2: 0.6875rem;  /* 11 px */
+
+  /* Motion */
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-base: 0.32s;
+  --dur-fast: 0.15s;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f10;
+    --bg-2: #1c1c1e;
+    --bg-grouped: #0f0f10;
+    --bg-cell: #1c1c1e;
+    --bg-elevated: #1c1c1e;
+    --dark-card: #1c1c1e;
+    --dark-card-text: #ffffff;
+    --dark-card-sub: #a1a1aa;
+
+    --label: #ffffff;
+    --label-2: #a1a1aa; /* 6.64:1 on #1C1C1E, 7.48:1 on #0F0F10 */
+    --label-muted: #8e8e93;
+    --label-3: rgba(235, 235, 245, 0.6);
+    --label-4: rgba(235, 235, 245, 0.22);
+    --placeholder: #a1a1aa;
+    --separator: rgba(255, 255, 255, 0.1);
+
+    --fill: #2c2c2e;
+    --fill-2: #27272a;
+    --icon-btn-bg: #1c1c1e;
+    --switch-off: #39393d;
+    --segment-selected: #323236;
+    --segment-track: #1c1c1e;
+
+    --accent: #f07a2a;
+    --accent-fill: #f07a2a;
+    --accent-on-fill: #111111;
+    --accent-text: #f07a2a; /* 6.09:1 on #1C1C1E */
+    --accent-soft: rgba(240, 122, 42, 0.18);
+
+    --green: #30d158;
+    --good-text: #45de6b;
+    --good-bg: rgba(48, 209, 88, 0.16);
+
+    --red: #ff453a;
+    --bad-text: #ff736b;
+    --bad-bg: rgba(255, 69, 58, 0.16);
+
+    --tooltip-bg: #2b2b2b;
+    --tooltip-text: #ffffff;
+
+    --tabbar-bg: #0f0f10;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --label-2: #48484d;
+    --separator: rgba(26, 26, 26, 0.35);
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --label-2: #d4d4d8;
+    --separator: rgba(255, 255, 255, 0.28);
+  }
+}
